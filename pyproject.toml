@@ -12,7 +12,7 @@ dependencies = [
   "httpx>=0.28,<0.30",
   "numpy>=1.26,<2.6",
   "pandas>=2.2,<4",
-  "pyarrow>=19,<27",
+  "pyarrow>=19,<28",
   "pydantic>=2.10,<3",
   "websockets>=15,<18",
 ]
