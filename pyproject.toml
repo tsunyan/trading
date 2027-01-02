@@ -10,7 +10,7 @@ requires-python = ">=3.12,<3.13"
 dependencies = [
   "backtrader==1.9.78.123",
   "httpx>=0.28,<0.30",
-  "numpy>=1.26,<2.6",
+  "numpy>=1.26,<2.7",
   "pandas>=2.2,<4",
   "pyarrow>=19,<28",
   "pydantic>=2.10,<3",
